@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  If you use these data, please cite the dataset as well as the
+  associated article.
+type: dataset
+authors:
+  - family-names: Li
+    given-names: Yue
+    affiliation: Xi'an Jiaotong-Liverpool University; Shanghai Art & Design Academy
+  - family-names: Dong
+    given-names: Yuji
+    email: yuji.dong02@xjtlu.edu.cn
+    affiliation: Xi'an Jiaotong-Liverpool University
+  - family-names: Yue
+    given-names: Yong
+    affiliation: Xi'an Jiaotong-Liverpool University
+title: >-
+  Data for "Affordances in Ambient Intelligence Interaction:
+  A Systematic Literature Review"
+version: 1.0.0
+date-released: '2026-12-20'
+url: https://github.com/pineapplemoon/affordance-in-AmI-SLR-data
+license: CC-BY-4.0
+keywords:
+  - systematic literature review
+  - affordance
+  - ambient intelligence
+  - human-computer interaction
